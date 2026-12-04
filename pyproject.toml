@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vigilroot"
+version = "0.1.0"
+description = "Defensive path resolution, directory jail containment, and traversal audit engine for Python."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Vigilroot Contributors" }]
+keywords = ["security", "path-traversal", "sandbox", "defensive-security", "filesystem-jail", "zipslip"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules"
+]
+
+[project.urls]
+Homepage = "https://github.com/mobi-uz/vigilroot"
+Repository = "https://github.com/mobi-uz/vigilroot"
